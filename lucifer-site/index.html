@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lucifer Tube - Seu streaming do submundo</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-left">
+            <i class="fas fa-bars menu-icon"></i>
+            <div class="logo">
+                <i class="fab fa-youtube logo-icon"></i>
+                <span>LuciferTube</span>
+            </div>
+        </div>
+        <div class="header-center">
+            <div class="search-box">
+                <input type="text" placeholder="Pesquisar">
+                <button><i class="fas fa-search"></i></button>
+            </div>
+            <i class="fas fa-microphone mic-icon"></i>
+        </div>
+        <div class="header-right">
+            <i class="fas fa-video"></i>
+            <i class="fas fa-th"></i>
+            <i class="fas fa-bell"></i>
+            <div class="user-avatar">L</div>
+        </div>
+    </header>
+
+    <main class="main-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-item active"><i class="fas fa-home"></i><span>Início</span></div>
+            <div class="sidebar-item"><i class="fas fa-compass"></i><span>Explorar</span></div>
+            <div class="sidebar-item"><i class="fas fa-play-circle"></i><span>Shorts</span></div>
+            <div class="sidebar-item"><i class="fas fa-layer-group"></i><span>Inscrições</span></div>
+            <hr>
+            <div class="sidebar-item"><i class="fas fa-folder"></i><span>Biblioteca</span></div>
+            <div class="sidebar-item"><i class="fas fa-history"></i><span>Histórico</span></div>
+        </aside>
+
+        <!-- Video Content -->
+        <section class="content">
+            <div class="categories">
+                <span class="category active">Tudo</span>
+                <span class="category">Séries</span>
+                <span class="category">Mistério</span>
+                <span class="category">Netflix</span>
+                <span class="category">Drama</span>
+                <span class="category">Fantasia</span>
+            </div>
+
+            <div class="video-grid" id="videoGrid">
+                <!-- Video Card 1 (Lúcifer) -->
+                <div class="video-card" onclick="openPlayer('https://www.youtube.com/embed/ueMwVGBwqRo')">
+                    <div class="thumbnail">
+                        <img src="https://images.alphacoders.com/116/1167191.jpg" alt="Lucifer Season 6">
+                        <span class="duration">2:15</span>
+                    </div>
+                    <div class="video-info">
+                        <div class="channel-icon">L</div>
+                        <div class="text-info">
+                            <h3>Lúcifer | Temporada Final | Trailer Oficial</h3>
+                            <p class="channel-name">Netflix Brasil</p>
+                            <p class="stats">1.5M visualizações • há 2 anos</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Video Card 2 -->
+                <div class="video-card" onclick="openPlayer('https://www.youtube.com/embed/X4bF_an36_w')">
+                    <div class="thumbnail">
+                        <img src="https://images6.alphacoders.com/694/694200.jpg" alt="Lucifer Pilot">
+                        <span class="duration">44:00</span>
+                    </div>
+                    <div class="video-info">
+                        <div class="channel-icon">L</div>
+                        <div class="text-info">
+                            <h3>Lúcifer: O Início de Tudo (Episódio Piloto)</h3>
+                            <p class="channel-name">Lucifer Fãs</p>
+                            <p class="stats">500K visualizações • há 6 anos</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Video Card 3 -->
+                <div class="video-card" onclick="openPlayer('https://www.youtube.com/embed/3mTh2joPPj8')">
+                    <div class="thumbnail">
+                        <img src="https://images8.alphacoders.com/102/1021461.jpg" alt="Lucifer Chloe">
+                        <span class="duration">10:30</span>
+                    </div>
+                    <div class="video-info">
+                        <div class="channel-icon">C</div>
+                        <div class="text-info">
+                            <h3>Os Melhores Momentos de Lúcifer e Chloe</h3>
+                            <p class="channel-name">Deckerstar Forever</p>
+                            <p class="stats">2M visualizações • há 1 ano</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Video Card 4 -->
+                <div class="video-card" onclick="openPlayer('https://www.youtube.com/embed/QNx2wEDdBWI')">
+                    <div class="thumbnail">
+                        <img src="https://images3.alphacoders.com/115/1158523.jpg" alt="Lucifer Soundtrack">
+                        <span class="duration">5:45</span>
+                    </div>
+                    <div class="video-info">
+                        <div class="channel-icon">S</div>
+                        <div class="text-info">
+                            <h3>Trilha Sonora Marcante de Lúcifer</h3>
+                            <p class="channel-name">Soundtrack Vibes</p>
+                            <p class="stats">800K visualizações • há 3 anos</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Video Player Modal -->
+    <div id="videoModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closePlayer()">&times;</span>
+            <div class="iframe-container">
+                <iframe id="videoIframe" src="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
